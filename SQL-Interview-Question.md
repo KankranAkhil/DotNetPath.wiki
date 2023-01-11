@@ -2,7 +2,7 @@
 2. Difference between SP and Function
 3. Explain Joins
 4. Indexes in SQL Server
-5. How to optimize s Store Procedure or SQL Query
+5. How to optimize Store Procedure or SQL Query
 - Use set nocount on eg row affected will not print
 - specify columns names instead of using *
 - Use schema name before objects or table name
