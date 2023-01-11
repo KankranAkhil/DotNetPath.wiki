@@ -77,3 +77,9 @@ value Bearer {token}
 16. Difference HttpResponseMEssage and IHttpActionResult?
 17. What is content negotiation in web API?
 18. What is MediaTypeFormatter class in web API?
+19. What are Response Codes in web api?
+- 1xx - informational- communicates transfer protocol-level information
+- 2xx - Success
+- 3xx - Redirection
+- 4xx - Client Error
+- 5xx - Server Error
