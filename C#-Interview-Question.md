@@ -1,0 +1,32 @@
+1. What are Access Specifiers? What is the default access modifier in a class?
+1. What is Boxing and Unboxing?
+1. What is the difference between “String” and “StringBuilder”? When to use what?
+1. What are the basic string operations in C#?
+1. What are Nullable types?
+1. Explain Generics in C#? When and why to use them?
+1. How to implement Exception Handling in C#?
+1. Can we execute multiple Catch blocks?
+1. What is a Finally block and give an example when to use it?
+1. Can we have only “Try” block without “Catch” block?
+1. What is the difference between “throw ex” and “throw”?
+1. What are the Loop types in C#?
+1. What is the difference between “continue” and “break” statement?
+1. What is the difference between Array and ArrayList (atleast 2)?
+1. What is the difference between Arraylist and Hashtable?
+1. What are Collections in C# and what are their types?
+1. What is IEnumerable in C#?
+1. What is the difference between IEnumerable and IQueryable in C#? Why to use IQueryable in sql queries?
+1. What is the difference between “out” and “ref” parameters?
+1. What is the purpose of “params” keyword?
+1. What is a Constructor?
+1. What are Extension Methods in C#? When to use them?
+1. What you mean by Delegate? When to use them?
+1. What are Multicast Delegates?
+1. What are Anonymous Delegates in C#?
+1. What are the differences between Events and Delegates?
+1. What is “this” keyword in C#? When to use it?
+1. What is the purpose of “using” keyword in C#?
+1. What is the difference between “is” and “as” operators?
+1. What is the difference between “Readonly” and “Constant” variables (atleast 3)?
+1. What is “Static” class? When to use it?
+1. What is the difference between “var” and “dynamic” in C#?
