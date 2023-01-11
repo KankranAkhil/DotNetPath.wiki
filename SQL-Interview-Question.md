@@ -13,6 +13,6 @@
 - select top 1 salary from (select distinct top N salary from tbl order by salary DESC)result order by salary
 7. What are ACID properties?
 - Atomicity: Each transaction is all or nothing
-- Consistency: Data should be valid according to all defined rules eg: integer data should goes to in int columns
+- Consistency: Data should be valid according to all defined rules or constraints eg: integer data should goes in to int columns
 - Isolation: Transaction doesn't affect each other
 - Durability: Committed data would not be lost, even after power failure.
