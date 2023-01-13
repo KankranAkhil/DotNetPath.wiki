@@ -1,0 +1,2 @@
+## Command: Install RabbitMQ on docker
+docker run -p 15672:15672 -p 5672:5672 --name rabbit-image-name rabbitmq:management
