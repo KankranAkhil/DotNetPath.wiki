@@ -19,6 +19,10 @@
 
 ***
 ## SOLID Principles
+
+  Why Solid: To avoid strong coupling of the code. Avoid duplicate code. Helps to reduce complexity, Increase readability/extensibility and Easy to 
+  maintain.
+
 1. Single Responsibility Principle
 
   A class should have only one reason to change. Every module or class should have responsibility over a single part of the functionality provided by 
