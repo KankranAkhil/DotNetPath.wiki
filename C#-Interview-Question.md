@@ -30,3 +30,19 @@
 1. What is the difference between “Readonly” and “Constant” variables (atleast 3)?
 1. What is “Static” class? When to use it?
 1. What is the difference between “var” and “dynamic” in C#?
+1. Why String is Immutable?
+
+String is a reference type datatype. 
+
+Its sequential collection of characters that is used to represent text. Strings are collection of System. Char object that value is read only.
+Array data structure is uses to store the string into memory in form of character array.
+
+String test = “test”; //4 characters, every character takes 2 byte in heap.
+
+Reasons:
+
+* Array data type
+* Security
+* Thread safety 
+* Caching : If two object have same value then both will point same object.
+  E.g. string x=”test”; string y=”test”; //Here x and y both will point same object.
