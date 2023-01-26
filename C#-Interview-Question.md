@@ -47,8 +47,14 @@ Reasons:
 * Caching : If two object have same value then both will point same object.
   E.g. string x=”test”; string y=”test”; //Here x and y both will point same object.
 
-**1. What are Primitive Data Types?**
+1. **What are Primitive Data Types?**
 
    Primitive data types are a set of basic data types from which all other data types are constructed. There are 8 primitive data types.
    Int (4 Byte), Short (2 Byte), Long (8 Byte), Byte (1 Byte), Float (4 Byte), Double (8 Byte), Char (16 bits) and Boolean (1 Byte)
+
+1. **Value type and Reference type?**
+
+   Value type holds a data value within its own memory space whereas reference type stores the address where value is being stored. Other words a 
+   reference type contains a pointer to another memory location that holds data.
+
 
